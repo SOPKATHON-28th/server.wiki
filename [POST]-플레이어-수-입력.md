@@ -1,6 +1,6 @@
 [POST] 플레이어 수 입력
 =====
-URL : 13.59.52.111:5000/api/penalty
+URL : 13.59.52.111:5000/api/player
 ### 요청 헤더
 ```
 Content-Type: application/json
