@@ -12,4 +12,4 @@ baseURL : 13.59.52.111
 
 
 ### 벌칙 뷰
- - [[GET] - /api/penalty](https://github.com/SOPKATHON-28th/server/wiki/%5BGET%5D-%EB%B2%8C%EC%B9%99)
+ - [[GET] - /api/penalty (벌칙)](https://github.com/SOPKATHON-28th/server/wiki/%5BGET%5D-%EB%B2%8C%EC%B9%99)
