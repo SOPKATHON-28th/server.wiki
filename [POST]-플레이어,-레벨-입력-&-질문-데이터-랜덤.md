@@ -9,8 +9,8 @@ Content-Type: application/json
 ### 요청 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `player` | 입력된 플레이어 수 | `Number` | NOT-NULL |
-| `level` | 질문 레벨 선택 (1: 순한, 2: 매운) | `Number` | NOT-NULL |
+| `player` | 입력된 플레이어 수 | `Number` |  |
+| `level` | 질문 레벨 선택 (1: 순한, 2: 매운) | `Number` |  |
 
 
 
