@@ -1,6 +1,6 @@
 [GET] 벌칙
 =====
-/api/penalty
+URL : 13.59.52.111:5000/api/penalty
 
 ### 요청 헤더
 ```
