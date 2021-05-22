@@ -9,16 +9,16 @@ Content-Type: application/json
 ### 요청 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `email` | 로그인 이메일 | `String` | NOT-NULL |
-| `password` | 로그인 비밀번호 | `String` | NOT-NULL |
+| `player` | 입력된 플레이어 수 | `Number` | NOT-NULL |
+
 
 
 ### 응답 바디
 | key | 설명 | 타입 | 비고 |
 |---|:---:|:---:|---:|
-| `email` | 로그인 이메일 | `String` |  |
-| `password` | 로그인 비밀번호 | `String` |  |
-| `userName` | 이름 | `String` |  |
+| `success` | 성공 여부 | `Boolean` |  |
+| `message` | 성공 상세 메세지 | `String` |  |
+| `player` | 플레이어 수 | `Number` |  |
 
 
 #### 성공
