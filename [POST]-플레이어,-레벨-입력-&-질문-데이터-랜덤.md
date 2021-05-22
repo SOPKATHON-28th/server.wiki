@@ -20,7 +20,7 @@ Content-Type: application/json
 | `success` | 성공 여부 | `Boolean` |  |
 | `message` | 성공 상세 메세지 | `String` |  |
 | `player` | 플레이어 수 | `Number` |  |
-| `question` - `id` | id값 | `String` |  |
+| `question` - `_id` | id값 | `String` |  |
 | `question` - `title` | 질문 내용 | `String` |  |
 | `question` - `level` | 질문 레벨 값 (1: 순한, 2: 매운) | `Number` |  |
 
