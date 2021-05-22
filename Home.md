@@ -7,3 +7,7 @@ API 명세서
 
 ### 메인 뷰
  - [[POST] - /player (플레이어 수 입력)](https://github.com/SOPKATHON-28th/server/wiki/%5BPOST%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+
+
+### 벌칙 뷰
+ - [[GET] - /penalty (플레이어 수 입력)](https://github.com/SOPKATHON-28th/server/wiki/%5BGET%5D-%EB%B2%8C%EC%B9%99)
